@@ -22,8 +22,5 @@ func openFile(path):
 	var dir:DirAccess=DirAccess.open(path)
 	var files:PackedStringArray=dir.get_files()
 	for file in files:
-		var button:DesktopButton=DesktopButton.new()
-		button.path=path+file
-		button.set_button("txt")
-		grid.add_child(button)
+		print(file, "TODO")
 	return grid

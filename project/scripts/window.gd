@@ -4,7 +4,9 @@ var resizing := false; var resize_direction := Vector2.ZERO
 var drag_start_pos := Vector2.ZERO; var drag_start_size := Vector2.ZERO
 var min_size := Vector2(100, 100); var max_size := Vector2(1000,600)
 var is_maximized = false
-var style_path; var theme_path; var app_name; var file_path
+var style_path = "uid://bsl6ilptmdqbq"
+var theme_path
+var app_name = "Placeholder"; var file_path
 var prev_size = Vector2.ZERO
 var prev_position
 var button_size = Vector2(20,20)
@@ -26,7 +28,8 @@ func _ready() -> void:
 
 func loadSeparation():
 	var slice = BoxContainer.new()
-	slice.theme=load(theme_path)
+	if theme_path:
+		slice.theme=load(theme_path)
 	slice.vertical=true
 	slice.add_theme_constant_override("separation",0)
 	return slice

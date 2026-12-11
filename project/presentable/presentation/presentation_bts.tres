@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PresentationResource" format=3 uid="uid://bgmijw0xu4csh"]
+
+[ext_resource type="Script" uid="uid://b3mpc2tymg820" path="res://scripts/presentation_resource.gd" id="1_x7hoy"]
+[ext_resource type="PackedScene" uid="uid://f3bv8cuffqlf" path="res://presentable/presentation/presentation_bts/Slide1.tscn" id="2_6rrgp"]
+[ext_resource type="PackedScene" uid="uid://cr0yfn4t04wnl" path="res://scenes/os.tscn" id="3_86x3r"]
+[ext_resource type="PackedScene" uid="uid://djq6gc83pcu0w" path="res://presentable/presentation/presentation_bts/Slide2.tscn" id="3_bhm10"]
+
+[resource]
+script = ExtResource("1_x7hoy")
+slides = Array[PackedScene]([ExtResource("2_6rrgp"), ExtResource("3_bhm10"), ExtResource("3_86x3r")])
+metadata/_custom_type_script = "uid://b3mpc2tymg820"

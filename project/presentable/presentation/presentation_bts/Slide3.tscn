@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://kjito8v3absv"]
+
+[ext_resource type="LabelSettings" uid="uid://bg10wau488g1w" path="res://presentable/presentation/presets/subtitle.tres" id="1_7dpiy"]
+[ext_resource type="LabelSettings" uid="uid://cwbjl6nl37ra5" path="res://presentable/presentation/presets/title_label_preset.tres" id="2_ll4rn"]
+
+[node name="Slide3" type="Control" unique_id=847793011]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label2" type="Label" parent="." unique_id=1935600936]
+layout_mode = 0
+offset_left = 433.0
+offset_top = 395.0
+offset_right = 719.0
+offset_bottom = 423.0
+text = "Quelque notes pour le futur..."
+label_settings = ExtResource("1_7dpiy")
+
+[node name="Label" type="Label" parent="." unique_id=1519819331]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -93.0
+offset_top = -11.5
+offset_right = 93.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Merci pour votre écoute"
+label_settings = ExtResource("2_ll4rn")

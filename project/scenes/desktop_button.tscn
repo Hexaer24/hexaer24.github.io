@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c84ujx3xqj0mj"]
+
+[ext_resource type="Script" uid="uid://dgamdfpy1urxx" path="res://scripts/desktop_button.gd" id="1_ru0ji"]
+[ext_resource type="Texture2D" uid="uid://cl4tc2d2asy6g" path="res://icon.svg" id="2_rqb4k"]
+
+[node name="DesktopButton" type="VBoxContainer" unique_id=1673193955]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ru0ji")
+metadata/_custom_type_script = "uid://dgamdfpy1urxx"
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1963554672]
+layout_mode = 2
+texture_normal = ExtResource("2_rqb4k")

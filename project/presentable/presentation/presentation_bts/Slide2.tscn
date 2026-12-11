@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://djq6gc83pcu0w"]
+
+[ext_resource type="LabelSettings" uid="uid://cwbjl6nl37ra5" path="res://presentable/presentation/presets/title_label_preset.tres" id="1_n78p8"]
+
+[node name="Slide2" type="Control" unique_id=1713306380]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label4" type="Label" parent="." unique_id=9986665]
+layout_mode = 0
+offset_left = 715.0
+offset_top = 5.0
+offset_right = 850.0
+offset_bottom = 158.0
+text = "BTS SIO:
+- Java
+- - Spring Boot
+- - Android Studio
+
+- C#"
+
+[node name="Label2" type="Label" parent="." unique_id=165955206]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 141.0
+offset_right = 271.0
+offset_bottom = 320.0
+text = "Pierre termier:
+- Première notion d'informatique
+
+- Python
+- CSS + HTML
+
+- Arduino"
+
+[node name="Label" type="Label" parent="." unique_id=1927116606]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 27.0
+offset_right = 186.0
+offset_bottom = 69.0
+text = "Parcours"
+label_settings = ExtResource("1_n78p8")
+
+[node name="Label3" type="Label" parent="." unique_id=357666933]
+layout_mode = 0
+offset_left = 323.0
+offset_top = 10.0
+offset_right = 465.0
+offset_bottom = 241.0
+text = "BUT informatique:
+- Javascript
+- Java
+- - JavaFX
+- - Android Studio
+
+- Assembly
+- C
+- R"
+
+[node name="Label" type="Label" parent="Label3" unique_id=1101879946]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 284.0
+offset_right = 305.0
+offset_bottom = 463.0
+text = "Projets:
+- Aidly:
+Web App pour les aidants de personnes
+agées en Vue.js
+
+- Stage:
+Mise à jour du calendrier de l'ESRF avec Python"
+
+[node name="Label5" type="Label" parent="." unique_id=1590133971]
+layout_mode = 0
+offset_left = 715.0
+offset_top = 206.0
+offset_right = 1063.0
+offset_bottom = 281.0
+text = "Projets:
+- Alternance
+Refonte du système de configuration
+de Bliss avec React.js et python
+
+Agimmo:
+Application de gestion en JavaFX"

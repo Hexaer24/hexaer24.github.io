@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="FileMetadataResource" format=3 uid="uid://dtbmeyh4wlh5b"]
+
+[ext_resource type="Script" uid="uid://f3r5gehuyxl6" path="res://scripts/FileMetadataResource.gd" id="1_7u5r2"]
+
+[resource]
+script = ExtResource("1_7u5r2")
+file_name = "Stage Synchrotron.txt"
+uid = "uid://bdkdgqhm8llmv"
+metadata/_custom_type_script = "uid://f3r5gehuyxl6"

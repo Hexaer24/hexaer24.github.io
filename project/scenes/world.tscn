@@ -1,4 +1,4 @@
-[gd_scene load_steps=30 format=4 uid="uid://bildxi1onwxua"]
+[gd_scene format=4 uid="uid://bildxi1onwxua"]
 
 [ext_resource type="PackedScene" uid="uid://kog4sf7ephm" path="res://scenes/player.tscn" id="1_5wtif"]
 [ext_resource type="Script" uid="uid://tra85djlfvxc" path="res://scripts/interact.gd" id="3_jfsct"]
@@ -109,18 +109,18 @@ albedo_color = Color(0.000693898, 0.000693898, 0.000693898, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_qfnet"]
 
-[node name="world" type="Node3D"]
+[node name="world" type="Node3D" unique_id=644302427]
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1570880706]
 transform = Transform3D(1, 0, 0, 0, 0.965926, 0.258819, 0, -0.258819, 0.965926, 0, 5, -25)
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=668699544]
 environment = SubResource("Environment_i7141")
 
-[node name="player" parent="." instance=ExtResource("1_5wtif")]
+[node name="player" parent="." unique_id=1660090723 instance=ExtResource("1_5wtif")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
-[node name="Skeleton3D" parent="player/player_model/rig_001" index="1"]
+[node name="Skeleton3D" parent="player/player_model/rig_001" index="1" unique_id=1590253347]
 bones/8/position = Vector3(0.470472, 0.162423, 1.49587)
 bones/8/rotation = Quaternion(0.274557, 0.651628, 0.651628, 0.274557)
 bones/8/scale = Vector3(1, 1, 1)
@@ -210,93 +210,93 @@ bones/184/position = Vector3(0, 0, 0)
 bones/184/rotation = Quaternion(0.340424, -0.624887, 0.634184, 0.302386)
 bones/187/rotation = Quaternion(0.99903, 0, -0.0312564, -0.0310165)
 
-[node name="room" parent="." instance=ExtResource("3_uqvx5")]
+[node name="room" parent="." unique_id=810235621 instance=ExtResource("3_uqvx5")]
 transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="room/Cube" index="0"]
+[node name="StaticBody3D" type="StaticBody3D" parent="room/Cube" parent_id_path=PackedInt32Array(810235621, 1183765596) index="0" unique_id=1879295488]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="room/Cube/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="room/Cube/StaticBody3D" unique_id=888109557]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.37354, 0.00497437, -0.325134)
 shape = SubResource("BoxShape3D_7r4gi")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="room/Cube/StaticBody3D"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="room/Cube/StaticBody3D" unique_id=2075898044]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05007, -0.00585938, 0.939885)
 shape = SubResource("BoxShape3D_w7kh3")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="room/Cube_001" index="0"]
+[node name="StaticBody3D" type="StaticBody3D" parent="room/Cube_001" parent_id_path=PackedInt32Array(810235621, 339303442) index="0" unique_id=1247954189]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="room/Cube_001/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="room/Cube_001/StaticBody3D" unique_id=1616872379]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.409183, 1.02112, 1.02606)
 shape = SubResource("BoxShape3D_i7141")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="room/Cube_001/StaticBody3D"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="room/Cube_001/StaticBody3D" unique_id=625405847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.06014, 1.00085, -0.884282)
 shape = SubResource("BoxShape3D_4mrxx")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="room/Cube_002" index="11"]
+[node name="StaticBody3D" type="StaticBody3D" parent="room/Cube_002" parent_id_path=PackedInt32Array(810235621, 800271459) index="11" unique_id=180621352]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="room/Cube_002/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="room/Cube_002/StaticBody3D" unique_id=1114924500]
 shape = SubResource("ConvexPolygonShape3D_jhx03")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="room/Plane_011" index="0"]
+[node name="StaticBody3D" type="StaticBody3D" parent="room/Plane_011" parent_id_path=PackedInt32Array(810235621, 1027125960) index="0" unique_id=53928355]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="room/Plane_011/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="room/Plane_011/StaticBody3D" unique_id=322764379]
 shape = SubResource("ConvexPolygonShape3D_o8fc1")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="room/Plane_012" index="0"]
+[node name="StaticBody3D" type="StaticBody3D" parent="room/Plane_012" parent_id_path=PackedInt32Array(810235621, 1731427729) index="0" unique_id=1554600904]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="room/Plane_012/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="room/Plane_012/StaticBody3D" unique_id=234313823]
 shape = SubResource("ConvexPolygonShape3D_xo05s")
 
-[node name="InteractZone" type="Area3D" parent="room/Cylinder" index="0"]
+[node name="InteractZone" type="Area3D" parent="room/Cylinder" parent_id_path=PackedInt32Array(810235621, 668207350) index="0" unique_id=573571099]
 transform = Transform3D(0.707107, 0, -0.707107, 0, 1, 0, 0.707107, 0, 0.707107, 0, 0, 0)
 script = ExtResource("3_jfsct")
 marker_path = NodePath("../../../ComputerMarker")
 look_object_path = NodePath("../../../Node3D/MeshInstance3D")
 
-[node name="Cylinder2" type="MeshInstance3D" parent="room/Cylinder" index="1"]
+[node name="Cylinder2" type="MeshInstance3D" parent="room/Cylinder" parent_id_path=PackedInt32Array(810235621, 668207350) index="1" unique_id=227171978]
 material_override = SubResource("ShaderMaterial_qfnet")
 mesh = SubResource("ArrayMesh_nqseh")
 skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="room"]
+[node name="StaticBody3D" type="StaticBody3D" parent="room" unique_id=1065348736]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="room/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="room/StaticBody3D" unique_id=511683066]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.95369, 2.01361, 0.950471)
 shape = SubResource("BoxShape3D_e3hyu")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="room/StaticBody3D"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="room/StaticBody3D" unique_id=1439323653]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.661881, 1.08612, 4.94113)
 shape = SubResource("BoxShape3D_jhx03")
 
-[node name="Node3D" type="Node3D" parent="."]
+[node name="Node3D" type="Node3D" parent="." unique_id=2051733729]
 transform = Transform3D(1.40039, 0, 0.720863, 0, 1, 0, -1.42784, 0, 0.707007, -1.68495, 1.30064, -1.69361)
 script = ExtResource("8_7r4gi")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D" unique_id=520548998]
 material_override = SubResource("StandardMaterial3D_7r4gi")
 mesh = SubResource("QuadMesh_e3hyu")
 
-[node name="Area3D" type="Area3D" parent="Node3D"]
+[node name="Area3D" type="Area3D" parent="Node3D" unique_id=498350123]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/Area3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/Area3D" unique_id=1847903781]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0256406)
 shape = SubResource("BoxShape3D_q5onr")
 
-[node name="SubViewport" type="SubViewport" parent="Node3D"]
+[node name="SubViewport" type="SubViewport" parent="Node3D" unique_id=1464238507]
 size = Vector2i(1024, 512)
 
-[node name="os" parent="Node3D/SubViewport" instance=ExtResource("7_i7141")]
+[node name="os" parent="Node3D/SubViewport" unique_id=234035113 instance=ExtResource("7_i7141")]
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Node3D" unique_id=1434260147]
 transform = Transform3D(1.08685, 0, 7.45058e-09, 0, 1.09727, 0, 2.38419e-07, 0, 0.351215, 0.00224304, 0, -0.180488)
 material_override = SubResource("StandardMaterial3D_71j4m")
 mesh = SubResource("BoxMesh_qfnet")
 
-[node name="ComputerMarker" type="Marker3D" parent="."]
+[node name="ComputerMarker" type="Marker3D" parent="." unique_id=438379386]
 transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, -1.1, 1.3, -1.1)
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=722547761]
 offset_left = 15.0
 offset_top = 14.0
 offset_right = 397.0
@@ -307,3 +307,4 @@ script = ExtResource("7_4mrxx")
 [editable path="player"]
 [editable path="player/player_model"]
 [editable path="room"]
+[editable path="Node3D/SubViewport/os"]

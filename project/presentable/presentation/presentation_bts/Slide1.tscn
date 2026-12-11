@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://f3bv8cuffqlf"]
+
+[ext_resource type="LabelSettings" uid="uid://cwbjl6nl37ra5" path="res://presentable/presentation/presets/title_label_preset.tres" id="1_l8jrm"]
+[ext_resource type="LabelSettings" uid="uid://bg10wau488g1w" path="res://presentable/presentation/presets/subtitle.tres" id="2_28tjj"]
+
+[node name="Slide1" type="Control" unique_id=360460516]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=674844636]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -25.5
+offset_right = 192.0
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Presentation parcours BTS"
+label_settings = ExtResource("1_l8jrm")
+
+[node name="Label2" type="Label" parent="." unique_id=1715977102]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -86.0
+offset_top = 54.0
+offset_right = 86.0
+offset_bottom = 82.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Par Mattis FLOOD"
+label_settings = ExtResource("2_28tjj")

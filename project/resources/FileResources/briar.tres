@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FileMetadataResource" format=3 uid="uid://cue44ewdedx35"]
+
+[ext_resource type="Script" uid="uid://f3r5gehuyxl6" path="res://scripts/FileMetadataResource.gd" id="1_l1o73"]
+
+[resource]
+script = ExtResource("1_l1o73")
+file_name = "briar.wav"
+uid = "uid://dlaods82cvcq4"
+file_type = 1
+metadata/_custom_type_script = "uid://f3r5gehuyxl6"
